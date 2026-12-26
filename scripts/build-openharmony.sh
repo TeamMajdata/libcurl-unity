@@ -98,6 +98,8 @@ lib="$prefix/lib"
   "$lib/libnghttp2.a" "$lib/libnghttp3.a" "$lib/libngtcp2_crypto_ossl.a" "$lib/libngtcp2.a" \
   "$lib/libssl.a" "$lib/libcrypto.a" "$lib/libz.a" -lm -ldl -pthread
 
+bash "$root/scripts/verify-openharmony.sh" "$build/libcurl.so" "$build/curl/lib/curl_config.h"
+
 # Keep the notices with the distributable, including the static compiler runtime.
 {
   for notice in curl/COPYING openssl/LICENSE.txt nghttp2/COPYING nghttp3/COPYING \
